@@ -1,0 +1,20 @@
+int age = 70;
+bool isStudent = false;
+
+if (age < 12)
+{
+    Console.WriteLine("Child discount applied");
+}
+else if (age >= 60)
+{
+    Console.WriteLine("Senior citizen discount applied");
+}
+else if (isStudent)
+{
+    Console.WriteLine("Student discount applied");
+}
+else
+{
+    Console.WriteLine("No discount applied");
+}
+// output: Senior citizen discount applied
